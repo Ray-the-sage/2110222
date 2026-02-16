@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<!-- saved from url=(0038)https://www.zra.org.zm/calculate-paye/ -->
+<html lang="en-US"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="profile" href="http://gmpg.org/xfn/11">
+    <link rel="pingback" href="https://www.zra.org.zm/xmlrpc.php">
+    <title>PAYE Calculator – Zambia Revenue Authority</title>
+<meta name="robots" content="max-image-preview:large">
+	<style>img:is([sizes="auto" i], [sizes^="auto," i]) { contain-intrinsic-size: 3000px 1500px }</style>
+	<link rel="dns-prefetch" href="https://fonts.googleapis.com/">
+<link rel="alternate" type="application/rss+xml" title="Zambia Revenue Authority » Feed" href="https://www.zra.org.zm/feed/">
+<link rel="alternate" type="application/rss+xml" title="Zambia Revenue Authority » Comments Feed" href="https://www.zra.org.zm/comments/feed/">
+<script type="text/javascript">
+/* <![CDATA[ */
+window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/16.0.1\/72x72\/","ext":".png","svgUrl":"https:\/\/s.w.org\/images\/core\/emoji\/16.0.1\/svg\/","svgExt":".svg","source":{"concatemoji":"https:\/\/www.zra.org.zm\/wp-includes\/js\/wp-emoji-release.min.js?ver=6.8.3"}};
+/*! This file is auto-generated */
+!function(s,n){var o,i,e;function c(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(o,JSON.stringify(t))}catch(e){}}function p(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data),a=(e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0),new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data));return t.every(function(e,t){return e===a[t]})}function u(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);for(var n=e.getImageData(16,16,1,1),a=0;a<n.data.length;a++)if(0!==n.data[a])return!1;return!0}function f(e,t,n,a){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!a(e,"\ud83e\udedf")}return!1}function g(e,t,n,a){var r="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):s.createElement("canvas"),o=r.getContext("2d",{willReadFrequently:!0}),i=(o.textBaseline="top",o.font="600 32px Arial",{});return e.forEach(function(e){i[e]=t(o,e,n,a)}),i}function t(e){var t=s.createElement("script");t.src=e,t.defer=!0,s.head.appendChild(t)}"undefined"!=typeof Promise&&(o="wpEmojiSettingsSupports",i=["flag","emoji"],n.supports={everything:!0,everythingExceptFlag:!0},e=new Promise(function(e){s.addEventListener("DOMContentLoaded",e,{once:!0})}),new Promise(function(t){var n=function(){try{var e=JSON.parse(sessionStorage.getItem(o));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+g.toString()+"("+[JSON.stringify(i),f.toString(),p.toString(),u.toString()].join(",")+"));",a=new Blob([e],{type:"text/javascript"}),r=new Worker(URL.createObjectURL(a),{name:"wpTestEmojiSupports"});return void(r.onmessage=function(e){c(n=e.data),r.terminate(),t(n)})}catch(e){}c(n=g(i,f,p,u))}t(n)}).then(function(e){for(var t in e)n.supports[t]=e[t],n.supports.everything=n.supports.everything&&n.supports[t],"flag"!==t&&(n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&n.supports[t]);n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&!n.supports.flag,n.DOMReady=!1,n.readyCallback=function(){n.DOMReady=!0}}).then(function(){return e}).then(function(){var e;n.supports.everything||(n.readyCallback(),(e=n.source||{}).concatemoji?t(e.concatemoji):e.wpemoji&&e.twemoji&&(t(e.twemoji),t(e.wpemoji)))}))}((window,document),window._wpemojiSettings);
+/* ]]> */
+</script>
+<link rel="stylesheet" id="formidable-css" href="./PAYE Calculator – Zambia Revenue Authority_files/formidableforms.css" type="text/css" media="all">
+<link rel="stylesheet" id="wplp-bakery-style-css" href="./PAYE Calculator – Zambia Revenue Authority_files/vc_style.css" type="text/css" media="all">
+<style id="wp-emoji-styles-inline-css" type="text/css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+</style>
+<link rel="stylesheet" id="wp-block-library-css" href="./PAYE Calculator – Zambia Revenue Authority_files/style.min.css" type="text/css" media="all">
+<style id="classic-theme-styles-inline-css" type="text/css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+</style>
+<style id="global-styles-inline-css" type="text/css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgba(6,147,227,1) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgba(252,185,0,1) 0%,rgba(255,105,0,1) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgba(255,105,0,1) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgba(255, 255, 255, 1), 6px 6px rgba(0, 0, 0, 1);--wp--preset--shadow--crisp: 6px 6px 0px rgba(0, 0, 0, 1);}:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}
+:root :where(.wp-block-pullquote){font-size: 1.5em;line-height: 1.6;}
+</style>
+<link rel="stylesheet" id="stm-stm-css" href="./PAYE Calculator – Zambia Revenue Authority_files/stm.css" type="text/css" media="all">
+<link rel="stylesheet" id="wpdm-font-awesome-css" href="./PAYE Calculator – Zambia Revenue Authority_files/all.min.css" type="text/css" media="all">
+<link rel="stylesheet" id="wpdm-front-bootstrap-css" href="./PAYE Calculator – Zambia Revenue Authority_files/bootstrap.min.css" type="text/css" media="all">
+<link rel="stylesheet" id="wpdm-front-css" href="./PAYE Calculator – Zambia Revenue Authority_files/front.css" type="text/css" media="all">
+<link rel="stylesheet" id="font-awesome-css" href="./PAYE Calculator – Zambia Revenue Authority_files/font-awesome.min.css" type="text/css" media="all">
+<link rel="stylesheet" id="owl-carousel-css" href="./PAYE Calculator – Zambia Revenue Authority_files/owl.carousel.min.css" type="text/css" media="all">
+<link rel="stylesheet" id="psacp-public-style-css" href="./PAYE Calculator – Zambia Revenue Authority_files/psacp-public.css" type="text/css" media="all">
+<link rel="stylesheet" id="tp_twitter_plugin_css-css" href="./PAYE Calculator – Zambia Revenue Authority_files/tp_twitter_plugin.css" type="text/css" media="screen">
+<link rel="stylesheet" id="wpos-slick-style-css" href="./PAYE Calculator – Zambia Revenue Authority_files/slick.css" type="text/css" media="all">
+<link rel="stylesheet" id="wppsac-public-style-css" href="./PAYE Calculator – Zambia Revenue Authority_files/recent-post-style.css" type="text/css" media="all">
+<link rel="stylesheet" id="bootstrap-css" href="./PAYE Calculator – Zambia Revenue Authority_files/bootstrap(1).min.css" type="text/css" media="all">
+<link rel="stylesheet" id="consulting-style-css" href="./PAYE Calculator – Zambia Revenue Authority_files/style.css" type="text/css" media="all">
+<link rel="stylesheet" id="consulting-layout-css" href="./PAYE Calculator – Zambia Revenue Authority_files/main.css" type="text/css" media="all">
+<style id="consulting-layout-inline-css" type="text/css">
+.page_title{ background-repeat: repeat !important; }.mtc, .mtc_h:hover{
+					color: #000000!important
+				}.stc, .stc_h:hover{
+					color: #2c33d2!important
+				}.ttc, .ttc_h:hover{
+					color: #e61e3a!important
+				}.mbc, .mbc_h:hover, .stm-search .stm_widget_search button{
+					background-color: #000000!important
+				}.sbc, .sbc_h:hover{
+					background-color: #2c33d2!important
+				}.tbc, .tbc_h:hover{
+					background-color: #e61e3a!important
+				}.mbdc, .mbdc_h:hover{
+					border-color: #000000!important
+				}.sbdc, .sbdc_h:hover{
+					border-color: #2c33d2!important
+				}.tbdc, .tbdc_h:hover{
+					border-color: #e61e3a!important
+				}body.home {background-color:#f5f5f5;} body.header_style_2 .header_top .top_nav .top_nav_wrapper{ float: left !important; } html body ul li.stm_megamenu > ul.sub-menu > li ul.sub-menu > li > a{ white-space: nowrap } .top_nav .top_nav_wrapper .sub-menu>li.menu-item-has-children>a{ white-space: nowrap } html body ul li.stm_megamenu > ul.sub-menu > li ul.sub-menu > li:last-child .stm_mega_textarea { white-space: normal } .vc_toggle_title>h4{ font-size: 10px !important; } .vc_toggle_title>h4:after{ width: 25px !important; height: 4px !important; border-radius: 2px !important; margin: 8px 0 0 !important; } .top_bar { display: block !important; } @media only screen and (max-width: 991px) .top_bar { display: block !important; } .top_bar_info_wr .top_bar_info{ padding: 0 0px 0 0 !important; } .top_bar_info_wr .top_bar_info li { padding: 5px 0px !important; margin-left: 18px !important; } /** Remove margin on mega menu **/ .stm-header .stm-navigation__default > ul > li.stm_megamenu__boxed > ul { margin: 0 !important; } /** Logo text styles **/ #text-top__logo { display: inline-block; font-weight: 800; color: #C0A062; font-size: 18px; margin-top: 12px; text-transform: uppercase; } /** Header Background **/ #header { background-color: rgba(0, 104, 169, 0.8) !important; } /** Logo **/ .stm-logo { margin: 0 !important; } /** Nav bar font family **/ .stm-navigation li.menu-item { font-family: "Poppins", sans-serif !important; } .stm-header .stm-navigation__default > ul > li > a { font-size: 15px !important; } /** Top bar **/ .stm-header__row_color_top { background-color: #fff; } /** Top Bar Links **/ .top-bar__link{ color: #0068a9 !important; } /* Exchange Rate Ticker */ #exchange-rate-ticker__row { overflow: visible; } /** My Account Button **/ .stm-header__element_btn_solid .btn_solid { color: white !important; background-color: #C0A062 !important; } /* Logo Mobile */ .stm_mobile__logo img{ max-width: 30%; } /* Main Menu on other pages */ .stm-navigation__default > ul:not(.sub-menu) > li.menu-item > a { color: #fff !important; } .stm-navigation__default .current-menu-item a { border-bottom: 1px solid #C0A062; } /** Useful Links Icon Margin Right **/ #useful-links__row div.icon { padding-right: 16px !important; } /** Useful Links Icon Boxes mobile styling **/ @media (max-width: 768px) { #useful-links__row__icon-boxes .icon_box { margin: 20px 0; text-align: center; } } /** Footer **/ .widget_contacts_address i, .widget_contacts_phone i, .widget_contacts_email i { color: #fff !important; } .copyright_row_wr { background-color: #f0f1f3; } .copyright_row_wr .copyright { color: black !important; } .stm_mobile__header .stm_mobile__switcher span { background-color: #ffffff !important; }
+</style>
+<link rel="stylesheet" id="select2-css" href="./PAYE Calculator – Zambia Revenue Authority_files/select2.min.css" type="text/css" media="all">
+<link rel="stylesheet" id="header_builder-css" href="./PAYE Calculator – Zambia Revenue Authority_files/header_builder.css" type="text/css" media="all">
+<link rel="stylesheet" id="stm-skin-custom-generated-css" href="./PAYE Calculator – Zambia Revenue Authority_files/skin-custom.css" type="text/css" media="all">
+<link rel="stylesheet" id="stm_megamenu-css" href="./PAYE Calculator – Zambia Revenue Authority_files/megamenu.css" type="text/css" media="all">
+<link rel="stylesheet" id="pojo-a11y-css" href="./PAYE Calculator – Zambia Revenue Authority_files/style(1).min.css" type="text/css" media="all">
+<!--[if lt IE 9]>
+<link rel='stylesheet' id='vc_lte_ie9-css' href='https://www.zra.org.zm/wp-content/plugins/js_composer/assets/css/vc_lte_ie9.min.css?ver=6.0.5' type='text/css' media='screen' />
+<![endif]-->
+<link rel="stylesheet" id="stm_hb_main-css" href="./PAYE Calculator – Zambia Revenue Authority_files/main(1).css" type="text/css" media="all">
+<link rel="stylesheet" id="stm_hb_sticky-css" href="./PAYE Calculator – Zambia Revenue Authority_files/sticky.css" type="text/css" media="all">
+<link rel="stylesheet" id="fontawesome-css" href="./PAYE Calculator – Zambia Revenue Authority_files/font-awesome(1).min.css" type="text/css" media="all">
+<link rel="stylesheet" id="stm-google-fonts-css" href="./PAYE Calculator – Zambia Revenue Authority_files/css" type="text/css" media="all">
+<link rel="stylesheet" id="myStyleSheets-css" href="./PAYE Calculator – Zambia Revenue Authority_files/wplp_front.css" type="text/css" media="all">
+<script type="text/javascript" src="./PAYE Calculator – Zambia Revenue Authority_files/jquery.min.js.download" id="jquery-core-js"></script>
+<script type="text/javascript" src="./PAYE Calculator – Zambia Revenue Authority_files/jquery-migrate.min.js.download" id="jquery-migrate-js"></script>
+<script type="text/javascript" src="./PAYE Calculator – Zambia Revenue Authority_files/popper.min.js.download" id="wpdm-poper-js"></script>
+<script type="text/javascript" src="./PAYE Calculator – Zambia Revenue Authority_files/bootstrap.min.js.download" id="wpdm-front-bootstrap-js"></script>
+<script type="text/javascript" id="wpdm-frontjs-js-extra">
+/* <![CDATA[ */
+var wpdm_url = {"home":"https:\/\/www.zra.org.zm\/","site":"https:\/\/www.zra.org.zm\/","ajax":"https:\/\/www.zra.org.zm\/wp-admin\/admin-ajax.php"};
+var wpdm_js = {"spinner":"<i class=\"fas fa-sun fa-spin\"><\/i>","client_id":"1e036b6b96d682dc34e8a6e9f9ca6e21"};
+/* ]]> */
+</script>
+<script type="text/javascript" src="./PAYE Calculator – Zambia Revenue Authority_files/front.js.download" id="wpdm-frontjs-js"></script>
+<script type="text/javascript" src="./PAYE Calculator – Zambia Revenue Authority_files/rbtools.min.js.download" async="" id="tp-tools-js"></script>
+<script type="text/javascript" src="./PAYE Calculator – Zambia Revenue Authority_files/rs6.min.js.download" async="" id="revmin-js"></script>
+<script type="text/javascript" src="./PAYE Calculator – Zambia Revenue Authority_files/megamenu.js.download" id="stm_megamenu-js"></script>
+<link rel="https://api.w.org/" href="https://www.zra.org.zm/wp-json/"><link rel="alternate" title="JSON" type="application/json" href="https://www.zra.org.zm/wp-json/wp/v2/pages/894"><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://www.zra.org.zm/xmlrpc.php?rsd">
+<meta name="generator" content="WordPress 6.8.3">
+<link rel="canonical" href="https://www.zra.org.zm/calculate-paye/">
+<link rel="shortlink" href="https://www.zra.org.zm/?p=894">
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://www.zra.org.zm/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.zra.org.zm%2Fcalculate-paye%2F">
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://www.zra.org.zm/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.zra.org.zm%2Fcalculate-paye%2F&amp;format=xml">
+<link rel="stylesheet" href="./PAYE Calculator – Zambia Revenue Authority_files/styles.min.css" as="style" onload="this.onload=null;this.rel=&#39;stylesheet&#39;"><noscript><link rel="stylesheet" href="https://www.zra.org.zm/wp-content/plugins/catfolders-document-gallery/assets/css/styles.min.css"></noscript>        <script type="text/javascript">
+            var ajaxurl = 'https://www.zra.org.zm/wp-admin/admin-ajax.php';
+            var stm_ajax_load_events = '08039caec6';
+            var stm_ajax_load_portfolio = 'f5bb5265c9';
+            var stm_ajax_add_event_member_sc = '56ceab1c6d';
+            var stm_custom_register = '8b4aaefaac';
+            var stm_get_prices = 'e5e01b7f16';
+            var stm_get_history = '8969c9a205';
+            var consulting_install_plugin = '7771a74822';
+            var stm_ajax_add_review = '241e8cd9d7';
+        </script>
+        <style type="text/css">.recentcomments a{display:inline !important;padding:0 !important;margin:0 !important;}</style><style type="text/css">
+#pojo-a11y-toolbar .pojo-a11y-toolbar-toggle a{ background-color: #0068a9;	color: #ffffff;}
+#pojo-a11y-toolbar .pojo-a11y-toolbar-overlay, #pojo-a11y-toolbar .pojo-a11y-toolbar-overlay ul.pojo-a11y-toolbar-items.pojo-a11y-links{ border-color: #0068a9;}
+body.pojo-a11y-focusable a:focus{ outline-style: solid !important;	outline-width: 1px !important;	outline-color: #FF0000 !important;}
+#pojo-a11y-toolbar{ top: 40% !important;}
+#pojo-a11y-toolbar .pojo-a11y-toolbar-overlay{ background-color: #ffffff;}
+#pojo-a11y-toolbar .pojo-a11y-toolbar-overlay ul.pojo-a11y-toolbar-items li.pojo-a11y-toolbar-item a, #pojo-a11y-toolbar .pojo-a11y-toolbar-overlay p.pojo-a11y-toolbar-title{ color: #333333;}
+#pojo-a11y-toolbar .pojo-a11y-toolbar-overlay ul.pojo-a11y-toolbar-items li.pojo-a11y-toolbar-item a.active{ background-color: #0068a9;	color: #ffffff;}
+@media (max-width: 767px) { #pojo-a11y-toolbar { top: 20& !important; } }</style><meta name="generator" content="Powered by WPBakery Page Builder - drag and drop page builder for WordPress.">
+<meta name="generator" content="Powered by Slider Revolution 6.6.15 - responsive, Mobile-Friendly Slider Plugin for WordPress with comfortable drag and drop interface.">
+<link href="./PAYE Calculator – Zambia Revenue Authority_files/css2" rel="stylesheet">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async="" src="./PAYE Calculator – Zambia Revenue Authority_files/js"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-KX6E0307X7');
+</script><link rel="icon" href="https://www.zra.org.zm/wp-content/uploads/2019/10/cropped-cropped-zra_logo_bird-02-32x32.png" sizes="32x32">
+<link rel="icon" href="https://www.zra.org.zm/wp-content/uploads/2019/10/cropped-cropped-zra_logo_bird-02-192x192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="https://www.zra.org.zm/wp-content/uploads/2019/10/cropped-cropped-zra_logo_bird-02-180x180.png">
+<meta name="msapplication-TileImage" content="https://www.zra.org.zm/wp-content/uploads/2019/10/cropped-cropped-zra_logo_bird-02-270x270.png">
+<script>function setREVStartSize(e){
+			//window.requestAnimationFrame(function() {
+				window.RSIW = window.RSIW===undefined ? window.innerWidth : window.RSIW;
+				window.RSIH = window.RSIH===undefined ? window.innerHeight : window.RSIH;
+				try {
+					var pw = document.getElementById(e.c).parentNode.offsetWidth,
+						newh;
+					pw = pw===0 || isNaN(pw) || (e.l=="fullwidth" || e.layout=="fullwidth") ? window.RSIW : pw;
+					e.tabw = e.tabw===undefined ? 0 : parseInt(e.tabw);
+					e.thumbw = e.thumbw===undefined ? 0 : parseInt(e.thumbw);
+					e.tabh = e.tabh===undefined ? 0 : parseInt(e.tabh);
+					e.thumbh = e.thumbh===undefined ? 0 : parseInt(e.thumbh);
+					e.tabhide = e.tabhide===undefined ? 0 : parseInt(e.tabhide);
+					e.thumbhide = e.thumbhide===undefined ? 0 : parseInt(e.thumbhide);
+					e.mh = e.mh===undefined || e.mh=="" || e.mh==="auto" ? 0 : parseInt(e.mh,0);
+					if(e.layout==="fullscreen" || e.l==="fullscreen")
+						newh = Math.max(e.mh,window.RSIH);
+					else{
+						e.gw = Array.isArray(e.gw) ? e.gw : [e.gw];
+						for (var i in e.rl) if (e.gw[i]===undefined || e.gw[i]===0) e.gw[i] = e.gw[i-1];
+						e.gh = e.el===undefined || e.el==="" || (Array.isArray(e.el) && e.el.length==0)? e.gh : e.el;
+						e.gh = Array.isArray(e.gh) ? e.gh : [e.gh];
+						for (var i in e.rl) if (e.gh[i]===undefined || e.gh[i]===0) e.gh[i] = e.gh[i-1];
+											
+						var nl = new Array(e.rl.length),
+							ix = 0,
+							sl;
+						e.tabw = e.tabhide>=pw ? 0 : e.tabw;
+						e.thumbw = e.thumbhide>=pw ? 0 : e.thumbw;
+						e.tabh = e.tabhide>=pw ? 0 : e.tabh;
+						e.thumbh = e.thumbhide>=pw ? 0 : e.thumbh;
+						for (var i in e.rl) nl[i] = e.rl[i]<window.RSIW ? 0 : e.rl[i];
+						sl = nl[0];
+						for (var i in nl) if (sl>nl[i] && nl[i]>0) { sl = nl[i]; ix=i;}
+						var m = pw>(e.gw[ix]+e.tabw+e.thumbw) ? 1 : (pw-(e.tabw+e.thumbw)) / (e.gw[ix]);
+						newh =  (e.gh[ix] * m) + (e.tabh + e.thumbh);
+					}
+					var el = document.getElementById(e.c);
+					if (el!==null && el) el.style.height = newh+"px";
+					el = document.getElementById(e.c+"_wrapper");
+					if (el!==null && el) {
+						el.style.height = newh+"px";
+						el.style.display = "block";
+					}
+				} catch(e){
+					console.log("Failure at Presize of Slider:" + e)
+				}
+			//});
+		  };</script>
+<style type="text/css" title="dynamic-css" class="options-output">.top_nav_wr .top_nav .logo a img{width:119px;}.top_nav_wr .top_nav .logo a img{height:72px;}body,
+					body .vc_general.vc_btn3 small,
+					.vc_testimonials.style_4.navigation-arrows .vc_testimonials_carousel_wr .item .testimonial_info,
+					.default_widgets .widget.widget_nav_menu ul li .children li,
+					.default_widgets .widget.widget_categories ul li .children li,
+					.default_widgets .widget.widget_product_categories ul li .children li,
+					.stm_sidebar .widget.widget_nav_menu ul li .children li,
+					.stm_sidebar .widget.widget_categories ul li .children li,
+					.stm_sidebar .widget.widget_product_categories ul li .children li,
+					.shop_widgets .widget.widget_nav_menu ul li .children li,
+					.shop_widgets .widget.widget_categories ul li .children li,
+					.shop_widgets .widget.widget_product_categories ul li .children li,
+					body.header_style_4 .header_top .icon_text .text strong{font-family:Open Sans;}h1, .h1,
+					h2, .h2,
+					h3, .h3,
+					h4, .h4,
+					h5, .h5,
+					h6, .h6,
+					.stm_works_wr.grid_with_carousel .owl-stage-outer .info .title,
+					.stocks_table .single-item div.exchange_box .stock-exchange,
+					.stm-header__hb .stm-navigation__default ul li,
+					.stm_contacts_widget,
+					.vc_testimonials.style_4.navigation-bullets .vc_testimonials_carousel_wr .item > p,
+					.vc_testimonials.style_4.navigation-arrows .vc_testimonials_carousel_wr .item > p,
+					.icon_box.style_1.icon_left p,
+					.stm_pricing_plan .top .title,
+					.stm_pricing_plan .top .price,
+					.stm_pricing_plan .top .subtitle,
+					.stm_pricing_plan .top .stm_label,
+					.top_nav .top_nav_wrapper > ul,
+					.top_nav .icon_text strong,
+					.stm_testimonials .item .testimonial-info .testimonial-text .name,
+					.stats_counter .counter_title,
+					.stm_contact .stm_contact_info .stm_contact_job,
+					.vacancy_table_wr .vacancy_table thead th,
+					.testimonials_carousel .testimonial .info .position,
+					.testimonials_carousel .testimonial .info .company,
+					.stm_gmap_wrapper .gmap_addresses .addresses .item .title,
+					.company_history > ul > li .year,
+					.stm_contacts_widget,
+					.stm_works_wr.grid .stm_works .item .item_wr .title,
+					.stm_works_wr.grid_with_filter .stm_works .item .info .title,
+					body .vc_general.vc_btn3,
+					.consulting-rev-title,
+					.consulting-rev-title-2,
+					.consulting-rev-title-3,
+					.consulting-rev-text,
+					body .vc_tta-container .vc_tta.vc_general.vc_tta-tabs.theme_style .vc_tta-tabs-container .vc_tta-tabs-list .vc_tta-tab a,
+					strong, b,
+					.button,
+					.woocommerce a.button,
+					.woocommerce button.button,
+					.woocommerce input.button,
+					.woocommerce-cart .wc-proceed-to-checkout a.checkout-button,
+					.woocommerce input.button.alt,
+					.request_callback p,
+					ul.comment-list .comment .comment-author,
+					.page-numbers .page-numbers,
+					#footer .footer_widgets .widget.widget_recent_entries ul li a,
+					.default_widgets .widget.widget_nav_menu ul li,
+					.default_widgets .widget.widget_categories ul li,
+					.default_widgets .widget.widget_product_categories ul li,
+					.stm_sidebar .widget.widget_nav_menu ul li, .stm_sidebar .widget.widget_categories ul li,
+					.stm_sidebar .widget.widget_product_categories ul li,
+					.shop_widgets .widget.widget_nav_menu ul li,
+					.shop_widgets .widget.widget_categories ul li,
+					.shop_widgets .widget.widget_product_categories ul li,
+					.default_widgets .widget.widget_recent_entries ul li a,
+					.stm_sidebar .widget.widget_recent_entries ul li a,
+					.shop_widgets .widget.widget_recent_entries ul li a,
+					.staff_bottom_wr .staff_bottom .infos .info,
+					.woocommerce .widget_price_filter .price_slider_amount .button,
+					.woocommerce ul.product_list_widget li .product-title,
+					.woocommerce ul.products li.product .price,
+					.woocommerce a.added_to_cart,
+					.woocommerce div.product .woocommerce-tabs ul.tabs li a,
+					.woocommerce div.product form.cart .variations label,
+					.woocommerce table.shop_table th,
+					.woocommerce-cart table.cart th.product-name a,
+					.woocommerce-cart table.cart td.product-name a,
+					.woocommerce-cart table.cart th .amount,
+					.woocommerce-cart table.cart td .amount,
+					.stm_services .item .item_wr .content .read_more,
+					.staff_list ul li .staff_info .staff_department,
+					.stm_partner.style_2 .stm_partner_content .position,
+					.comment-body .comment-text ul li,
+					body.header_style_4 .header_top .icon_text.big .text strong,
+					.info_box .read_more,
+					.stm_services_tabs .service_tab_item .service_name,
+					.stm_services_tabs .services_categories ul li a,
+					.stm_services_tabs .service_tab_item .service_cost,
+					.vc_custom_heading .subtitle,
+					.stm_gmap_wrapper .gmap_addresses .addresses .item .title,
+					.info_box h4,
+					.testimonials_carousel.style_2 .item .testimonial-info .testimonial-text .name,
+					.staff_carousel_item .staff_department,
+					body.header_style_5 .header_top .info-text strong,
+					.stm_works_wr.grid_2.style_1 .stm_works .item .item_wr .title,
+					.stm_works_wr.grid_2.style_2 .stm_works .item .item_wr .title,
+					.stm_works_wr.grid_with_filter.style_1 .stm_works .item .item_wr .title,
+					.stm_works_wr.grid_with_filter.style_2 .stm_works .item .item_wr .title,
+					body.header_style_7 .side_nav .main_menu_nav > li > a,
+					body.header_style_7 .side_nav .main_menu_nav > li ul li a,
+					body.header_style_5 .header_top .info-text b{font-family:Montserrat;}h1, .h1{font-weight:700;}h1, .h1{font-size:70px;}h1, .h1{line-height:70px;}h1, .h1{text-transform:none;}h2, .h2{font-weight:700;}h2, .h2{font-size:40px;}h2, .h2{line-height:44px;}h2, .h2{text-transform:none;}h3, .h3{font-weight:700;}h3, .h3{font-size:24px;}h3, .h3{line-height:26px;}h4, .h4{font-weight:700;}h4, .h4{font-size:20px;}h4, .h4{line-height:22px;}h5, .h5{font-weight:400;}h5, .h5{font-size:18px;}h5, .h5{line-height:20px;}h6, .h6{font-weight:400;}h6, .h6{font-size:16px;}</style>
+<noscript><style> .wpb_animate_when_almost_visible { opacity: 1; }</style></noscript><meta name="generator" content="WordPress Download Manager 3.2.76">
+                <style>
+        /* WPDM Link Template Styles */        </style>
+                <style>
+
+            :root {
+                --color-primary: #4a8eff;
+                --color-primary-rgb: 74, 142, 255;
+                --color-primary-hover: #5998ff;
+                --color-primary-active: #3281ff;
+                --color-secondary: #6c757d;
+                --color-secondary-rgb: 108, 117, 125;
+                --color-secondary-hover: #6c757d;
+                --color-secondary-active: #6c757d;
+                --color-success: #018e11;
+                --color-success-rgb: 1, 142, 17;
+                --color-success-hover: #0aad01;
+                --color-success-active: #0c8c01;
+                --color-info: #2CA8FF;
+                --color-info-rgb: 44, 168, 255;
+                --color-info-hover: #2CA8FF;
+                --color-info-active: #2CA8FF;
+                --color-warning: #FFB236;
+                --color-warning-rgb: 255, 178, 54;
+                --color-warning-hover: #FFB236;
+                --color-warning-active: #FFB236;
+                --color-danger: #ff5062;
+                --color-danger-rgb: 255, 80, 98;
+                --color-danger-hover: #ff5062;
+                --color-danger-active: #ff5062;
+                --color-green: #30b570;
+                --color-blue: #0073ff;
+                --color-purple: #8557D3;
+                --color-red: #ff5062;
+                --color-muted: rgba(69, 89, 122, 0.6);
+                --wpdm-font: "Rubik", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+            }
+
+            .wpdm-download-link.btn.btn-primary {
+                border-radius: 4px;
+            }
+
+
+        </style>
+        <script src="./PAYE Calculator – Zambia Revenue Authority_files/wp-emoji-release.min.js.download" defer=""></script></head>
+<body class="wp-singular page-template-default page page-id-894 wp-theme-consulting site_layout_denver  header_style_2 sticky_menu wpb-js-composer js-comp-ver-6.0.5 vc_responsive"><a id="pojo-a11y-skip-content" class="pojo-skip-link pojo-skip-content" tabindex="1" accesskey="s" href="https://www.zra.org.zm/calculate-paye/#content">Skip to content</a><nav id="pojo-a11y-toolbar" class="pojo-a11y-toolbar-right pojo-a11y-" role="navigation">
+			<div class="pojo-a11y-toolbar-toggle">
+				<a class="pojo-a11y-toolbar-link pojo-a11y-toolbar-toggle-link" href="javascript:void(0);" title="Accessibility Tools" role="button">
+					<span class="pojo-sr-only sr-only">Open toolbar</span>
+					<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="currentColor" width="1em">
+						<title>Accessibility Tools</title>
+						<path d="M50 .8c5.7 0 10.4 4.7 10.4 10.4S55.7 21.6 50 21.6s-10.4-4.7-10.4-10.4S44.3.8 50 .8zM92.2 32l-21.9 2.3c-2.6.3-4.6 2.5-4.6 5.2V94c0 2.9-2.3 5.2-5.2 5.2H60c-2.7 0-4.9-2.1-5.2-4.7l-2.2-24.7c-.1-1.5-1.4-2.5-2.8-2.4-1.3.1-2.2 1.1-2.4 2.4l-2.2 24.7c-.2 2.7-2.5 4.7-5.2 4.7h-.5c-2.9 0-5.2-2.3-5.2-5.2V39.4c0-2.7-2-4.9-4.6-5.2L7.8 32c-2.6-.3-4.6-2.5-4.6-5.2v-.5c0-2.6 2.1-4.7 4.7-4.7h.5c19.3 1.8 33.2 2.8 41.7 2.8s22.4-.9 41.7-2.8c2.6-.2 4.9 1.6 5.2 4.3v1c-.1 2.6-2.1 4.8-4.8 5.1z"></path>					</svg>
+				</a>
+			</div>
+			<div class="pojo-a11y-toolbar-overlay">
+				<div class="pojo-a11y-toolbar-inner">
+					<p class="pojo-a11y-toolbar-title">Accessibility Tools</p>
+					
+					<ul class="pojo-a11y-toolbar-items pojo-a11y-tools">
+																			<li class="pojo-a11y-toolbar-item">
+								<a href="https://www.zra.org.zm/calculate-paye/#" class="pojo-a11y-toolbar-link pojo-a11y-btn-resize-font pojo-a11y-btn-resize-plus" data-action="resize-plus" data-action-group="resize" tabindex="-1" role="button">
+									<span class="pojo-a11y-toolbar-icon"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" width="1em" viewBox="0 0 448 448"><title>Increase Text</title><path fill="currentColor" d="M256 200v16c0 4.25-3.75 8-8 8h-56v56c0 4.25-3.75 8-8 8h-16c-4.25 0-8-3.75-8-8v-56h-56c-4.25 0-8-3.75-8-8v-16c0-4.25 3.75-8 8-8h56v-56c0-4.25 3.75-8 8-8h16c4.25 0 8 3.75 8 8v56h56c4.25 0 8 3.75 8 8zM288 208c0-61.75-50.25-112-112-112s-112 50.25-112 112 50.25 112 112 112 112-50.25 112-112zM416 416c0 17.75-14.25 32-32 32-8.5 0-16.75-3.5-22.5-9.5l-85.75-85.5c-29.25 20.25-64.25 31-99.75 31-97.25 0-176-78.75-176-176s78.75-176 176-176 176 78.75 176 176c0 35.5-10.75 70.5-31 99.75l85.75 85.75c5.75 5.75 9.25 14 9.25 22.5z"></path></svg></span><span class="pojo-a11y-toolbar-text">Increase Text</span>								</a>
+							</li>
+							
+							<li class="pojo-a11y-toolbar-item">
+								<a href="https://www.zra.org.zm/calculate-paye/#" class="pojo-a11y-toolbar-link pojo-a11y-btn-resize-font pojo-a11y-btn-resize-minus" data-action="resize-minus" data-action-group="resize" tabindex="-1" role="button">
+									<span class="pojo-a11y-toolbar-icon"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" width="1em" viewBox="0 0 448 448"><title>Decrease Text</title><path fill="currentColor" d="M256 200v16c0 4.25-3.75 8-8 8h-144c-4.25 0-8-3.75-8-8v-16c0-4.25 3.75-8 8-8h144c4.25 0 8 3.75 8 8zM288 208c0-61.75-50.25-112-112-112s-112 50.25-112 112 50.25 112 112 112 112-50.25 112-112zM416 416c0 17.75-14.25 32-32 32-8.5 0-16.75-3.5-22.5-9.5l-85.75-85.5c-29.25 20.25-64.25 31-99.75 31-97.25 0-176-78.75-176-176s78.75-176 176-176 176 78.75 176 176c0 35.5-10.75 70.5-31 99.75l85.75 85.75c5.75 5.75 9.25 14 9.25 22.5z"></path></svg></span><span class="pojo-a11y-toolbar-text">Decrease Text</span>								</a>
+							</li>
+						
+													<li class="pojo-a11y-toolbar-item">
+								<a href="https://www.zra.org.zm/calculate-paye/#" class="pojo-a11y-toolbar-link pojo-a11y-btn-background-group pojo-a11y-btn-grayscale" data-action="grayscale" data-action-group="schema" tabindex="-1" role="button">
+									<span class="pojo-a11y-toolbar-icon"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" width="1em" viewBox="0 0 448 448"><title>Grayscale</title><path fill="currentColor" d="M15.75 384h-15.75v-352h15.75v352zM31.5 383.75h-8v-351.75h8v351.75zM55 383.75h-7.75v-351.75h7.75v351.75zM94.25 383.75h-7.75v-351.75h7.75v351.75zM133.5 383.75h-15.5v-351.75h15.5v351.75zM165 383.75h-7.75v-351.75h7.75v351.75zM180.75 383.75h-7.75v-351.75h7.75v351.75zM196.5 383.75h-7.75v-351.75h7.75v351.75zM235.75 383.75h-15.75v-351.75h15.75v351.75zM275 383.75h-15.75v-351.75h15.75v351.75zM306.5 383.75h-15.75v-351.75h15.75v351.75zM338 383.75h-15.75v-351.75h15.75v351.75zM361.5 383.75h-15.75v-351.75h15.75v351.75zM408.75 383.75h-23.5v-351.75h23.5v351.75zM424.5 383.75h-8v-351.75h8v351.75zM448 384h-15.75v-352h15.75v352z"></path></svg></span><span class="pojo-a11y-toolbar-text">Grayscale</span>								</a>
+							</li>
+						
+													<li class="pojo-a11y-toolbar-item">
+								<a href="https://www.zra.org.zm/calculate-paye/#" class="pojo-a11y-toolbar-link pojo-a11y-btn-background-group pojo-a11y-btn-high-contrast" data-action="high-contrast" data-action-group="schema" tabindex="-1" role="button">
+									<span class="pojo-a11y-toolbar-icon"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" width="1em" viewBox="0 0 448 448"><title>High Contrast</title><path fill="currentColor" d="M192 360v-272c-75 0-136 61-136 136s61 136 136 136zM384 224c0 106-86 192-192 192s-192-86-192-192 86-192 192-192 192 86 192 192z"></path></svg></span><span class="pojo-a11y-toolbar-text">High Contrast</span>								</a>
+							</li>
+						
+													<li class="pojo-a11y-toolbar-item">
+								<a href="https://www.zra.org.zm/calculate-paye/#" class="pojo-a11y-toolbar-link pojo-a11y-btn-background-group pojo-a11y-btn-negative-contrast" data-action="negative-contrast" data-action-group="schema" tabindex="-1" role="button">
+
+									<span class="pojo-a11y-toolbar-icon"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" width="1em" viewBox="0 0 448 448"><title>Negative Contrast</title><path fill="currentColor" d="M416 240c-23.75-36.75-56.25-68.25-95.25-88.25 10 17 15.25 36.5 15.25 56.25 0 61.75-50.25 112-112 112s-112-50.25-112-112c0-19.75 5.25-39.25 15.25-56.25-39 20-71.5 51.5-95.25 88.25 42.75 66 111.75 112 192 112s149.25-46 192-112zM236 144c0-6.5-5.5-12-12-12-41.75 0-76 34.25-76 76 0 6.5 5.5 12 12 12s12-5.5 12-12c0-28.5 23.5-52 52-52 6.5 0 12-5.5 12-12zM448 240c0 6.25-2 12-5 17.25-46 75.75-130.25 126.75-219 126.75s-173-51.25-219-126.75c-3-5.25-5-11-5-17.25s2-12 5-17.25c46-75.5 130.25-126.75 219-126.75s173 51.25 219 126.75c3 5.25 5 11 5 17.25z"></path></svg></span><span class="pojo-a11y-toolbar-text">Negative Contrast</span>								</a>
+							</li>
+						
+													<li class="pojo-a11y-toolbar-item">
+								<a href="https://www.zra.org.zm/calculate-paye/#" class="pojo-a11y-toolbar-link pojo-a11y-btn-background-group pojo-a11y-btn-light-background" data-action="light-background" data-action-group="schema" tabindex="-1" role="button">
+									<span class="pojo-a11y-toolbar-icon"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" width="1em" viewBox="0 0 448 448"><title>Light Background</title><path fill="currentColor" d="M184 144c0 4.25-3.75 8-8 8s-8-3.75-8-8c0-17.25-26.75-24-40-24-4.25 0-8-3.75-8-8s3.75-8 8-8c23.25 0 56 12.25 56 40zM224 144c0-50-50.75-80-96-80s-96 30-96 80c0 16 6.5 32.75 17 45 4.75 5.5 10.25 10.75 15.25 16.5 17.75 21.25 32.75 46.25 35.25 74.5h57c2.5-28.25 17.5-53.25 35.25-74.5 5-5.75 10.5-11 15.25-16.5 10.5-12.25 17-29 17-45zM256 144c0 25.75-8.5 48-25.75 67s-40 45.75-42 72.5c7.25 4.25 11.75 12.25 11.75 20.5 0 6-2.25 11.75-6.25 16 4 4.25 6.25 10 6.25 16 0 8.25-4.25 15.75-11.25 20.25 2 3.5 3.25 7.75 3.25 11.75 0 16.25-12.75 24-27.25 24-6.5 14.5-21 24-36.75 24s-30.25-9.5-36.75-24c-14.5 0-27.25-7.75-27.25-24 0-4 1.25-8.25 3.25-11.75-7-4.5-11.25-12-11.25-20.25 0-6 2.25-11.75 6.25-16-4-4.25-6.25-10-6.25-16 0-8.25 4.5-16.25 11.75-20.5-2-26.75-24.75-53.5-42-72.5s-25.75-41.25-25.75-67c0-68 64.75-112 128-112s128 44 128 112z"></path></svg></span><span class="pojo-a11y-toolbar-text">Light Background</span>								</a>
+							</li>
+						
+													<li class="pojo-a11y-toolbar-item">
+								<a href="https://www.zra.org.zm/calculate-paye/#" class="pojo-a11y-toolbar-link pojo-a11y-btn-links-underline" data-action="links-underline" data-action-group="toggle" tabindex="-1" role="button">
+									<span class="pojo-a11y-toolbar-icon"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" width="1em" viewBox="0 0 448 448"><title>Links Underline</title><path fill="currentColor" d="M364 304c0-6.5-2.5-12.5-7-17l-52-52c-4.5-4.5-10.75-7-17-7-7.25 0-13 2.75-18 8 8.25 8.25 18 15.25 18 28 0 13.25-10.75 24-24 24-12.75 0-19.75-9.75-28-18-5.25 5-8.25 10.75-8.25 18.25 0 6.25 2.5 12.5 7 17l51.5 51.75c4.5 4.5 10.75 6.75 17 6.75s12.5-2.25 17-6.5l36.75-36.5c4.5-4.5 7-10.5 7-16.75zM188.25 127.75c0-6.25-2.5-12.5-7-17l-51.5-51.75c-4.5-4.5-10.75-7-17-7s-12.5 2.5-17 6.75l-36.75 36.5c-4.5 4.5-7 10.5-7 16.75 0 6.5 2.5 12.5 7 17l52 52c4.5 4.5 10.75 6.75 17 6.75 7.25 0 13-2.5 18-7.75-8.25-8.25-18-15.25-18-28 0-13.25 10.75-24 24-24 12.75 0 19.75 9.75 28 18 5.25-5 8.25-10.75 8.25-18.25zM412 304c0 19-7.75 37.5-21.25 50.75l-36.75 36.5c-13.5 13.5-31.75 20.75-50.75 20.75-19.25 0-37.5-7.5-51-21.25l-51.5-51.75c-13.5-13.5-20.75-31.75-20.75-50.75 0-19.75 8-38.5 22-52.25l-22-22c-13.75 14-32.25 22-52 22-19 0-37.5-7.5-51-21l-52-52c-13.75-13.75-21-31.75-21-51 0-19 7.75-37.5 21.25-50.75l36.75-36.5c13.5-13.5 31.75-20.75 50.75-20.75 19.25 0 37.5 7.5 51 21.25l51.5 51.75c13.5 13.5 20.75 31.75 20.75 50.75 0 19.75-8 38.5-22 52.25l22 22c13.75-14 32.25-22 52-22 19 0 37.5 7.5 51 21l52 52c13.75 13.75 21 31.75 21 51z"></path></svg></span><span class="pojo-a11y-toolbar-text">Links Underline</span>								</a>
+							</li>
+						
+													<li class="pojo-a11y-toolbar-item">
+								<a href="https://www.zra.org.zm/calculate-paye/#" class="pojo-a11y-toolbar-link pojo-a11y-btn-readable-font" data-action="readable-font" data-action-group="toggle" tabindex="-1" role="button">
+									<span class="pojo-a11y-toolbar-icon"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" width="1em" viewBox="0 0 448 448"><title>Readable Font</title><path fill="currentColor" d="M181.25 139.75l-42.5 112.5c24.75 0.25 49.5 1 74.25 1 4.75 0 9.5-0.25 14.25-0.5-13-38-28.25-76.75-46-113zM0 416l0.5-19.75c23.5-7.25 49-2.25 59.5-29.25l59.25-154 70-181h32c1 1.75 2 3.5 2.75 5.25l51.25 120c18.75 44.25 36 89 55 133 11.25 26 20 52.75 32.5 78.25 1.75 4 5.25 11.5 8.75 14.25 8.25 6.5 31.25 8 43 12.5 0.75 4.75 1.5 9.5 1.5 14.25 0 2.25-0.25 4.25-0.25 6.5-31.75 0-63.5-4-95.25-4-32.75 0-65.5 2.75-98.25 3.75 0-6.5 0.25-13 1-19.5l32.75-7c6.75-1.5 20-3.25 20-12.5 0-9-32.25-83.25-36.25-93.5l-112.5-0.5c-6.5 14.5-31.75 80-31.75 89.5 0 19.25 36.75 20 51 22 0.25 4.75 0.25 9.5 0.25 14.5 0 2.25-0.25 4.5-0.5 6.75-29 0-58.25-5-87.25-5-3.5 0-8.5 1.5-12 2-15.75 2.75-31.25 3.5-47 3.5z"></path></svg></span><span class="pojo-a11y-toolbar-text">Readable Font</span>								</a>
+							</li>
+																		<li class="pojo-a11y-toolbar-item">
+							<a href="https://www.zra.org.zm/calculate-paye/#" class="pojo-a11y-toolbar-link pojo-a11y-btn-reset" data-action="reset" tabindex="-1" role="button">
+								<span class="pojo-a11y-toolbar-icon"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" width="1em" viewBox="0 0 448 448"><title>Reset</title><path fill="currentColor" d="M384 224c0 105.75-86.25 192-192 192-57.25 0-111.25-25.25-147.75-69.25-2.5-3.25-2.25-8 0.5-10.75l34.25-34.5c1.75-1.5 4-2.25 6.25-2.25 2.25 0.25 4.5 1.25 5.75 3 24.5 31.75 61.25 49.75 101 49.75 70.5 0 128-57.5 128-128s-57.5-128-128-128c-32.75 0-63.75 12.5-87 34.25l34.25 34.5c4.75 4.5 6 11.5 3.5 17.25-2.5 6-8.25 10-14.75 10h-112c-8.75 0-16-7.25-16-16v-112c0-6.5 4-12.25 10-14.75 5.75-2.5 12.75-1.25 17.25 3.5l32.5 32.25c35.25-33.25 83-53 132.25-53 105.75 0 192 86.25 192 192z"></path></svg></span>
+								<span class="pojo-a11y-toolbar-text">Reset</span>
+							</a>
+						</li>
+					</ul>
+									</div>
+			</div>
+		</nav>
+
+<div id="wrapper">
+    <div id="fullpage" class="content_wrapper">
+                        <header id="header" style="padding-bottom: 0px;">
+                            <style type="text/css" id="styles-stm_hb_settings">@media (max-width:1023px) and (min-width:425px) {.stm-header__element.object236{order: -2300}}@media (max-width:425px) {.stm-header__element.object236{order: -2300}}.stm-header__element.object236{}@media (max-width:1023px) and (min-width:425px) {.stm-header__element.object238{order: -2300}}@media (max-width:425px) {.stm-header__element.object238{order: -2300}}.stm-header__element.object238{}@media (max-width:1023px) and (min-width:425px) {.stm-header__element.object241{order: -1100}}@media (max-width:425px) {.stm-header__element.object241{order: -1100}}.stm-header__element.object241{}@media (max-width:1023px) and (min-width:425px) {.stm-header__element.object241{display: none!important};}@media (max-width:425px) {.stm-header__element.object241{display: none!important};}@media (max-width:1023px) and (min-width:425px) {.stm-header__element.object243{order: -1330}}@media (max-width:425px) {.stm-header__element.object243{order: -1330}}.stm-header__element.object243{}@media (max-width:1023px) and (min-width:425px) {.stm-header__element.object245{order: -1330}}@media (max-width:425px) {.stm-header__element.object245{order: -1330}}.stm-header__element.object245{}@media (max-width:1023px) and (min-width:425px) {.stm-header__element.object247{order: -1330}}@media (max-width:425px) {.stm-header__element.object247{order: -1330}}.stm-header__element.object247{}@media (max-width:1023px) and (min-width:425px) {.stm-header__element.object574{order: -1330}}@media (max-width:425px) {.stm-header__element.object574{order: -1330}}.stm-header__element.object574{}@media (min-width:1023px) {.stm-header__element.object574{display: none!important};}@media (max-width:1023px) and (min-width:425px) {.stm-header__element.object574{display: none!important};}@media (max-width:425px) {.stm-header__element.object574{display: none!important};}@media (max-width:1023px) and (min-width:425px) {.stm-header__element.object326{order: -1330}}@media (max-width:425px) {.stm-header__element.object326{order: -1330}}.stm-header__element.object326{}@media (max-width:1023px) and (min-width:425px) {.stm-header__element.object472{order: -1330}}@media (max-width:425px) {.stm-header__element.object472{order: -1330}}.stm-header__element.object472{}@media (max-width:1023px) and (min-width:425px) {.stm-header__element.object253{order: -1330}}@media (max-width:425px) {.stm-header__element.object253{order: -1330}}.stm-header__element.object253{}@media (max-width:1023px) and (min-width:425px) {.stm-header__element.object257{order: -13100}}@media (max-width:425px) {.stm-header__element.object257{order: -13100}}.stm-header__element.object257{}@media (min-width:1023px) {.stm-header__element.object257{display: none!important};}@media (max-width:1023px) and (min-width:425px) {.stm-header__element.object257{display: none!important};}@media (max-width:425px) {.stm-header__element.object257{display: none!important};}@media (max-width:1023px) and (min-width:425px) {.stm-header__element.object259{order: -1200}}@media (max-width:425px) {.stm-header__element.object259{order: -1200}}.stm-header__element.object259{}@media (min-width:1023px) {.stm-header__element.object259{display: none!important};}@media (max-width:1023px) and (min-width:425px) {.stm-header__element.object259{display: none!important};}@media (max-width:425px) {.stm-header__element.object259{display: none!important};}.stm-header{}.stm-header:before{background-color:#c0a062;}.stm-header__row_color_top{padding-top:24px;padding-bottom:19px;color:#ffffff;} .stm-header__row_color_top .stm-icontext__text {color:#ffffff;} .stm-header__row_color_top a {color:#ffffff;} .stm-header__row_color_top .dropdown-toggle {color:#ffffff!important;} .stm-header__row_color_top a:hover, .stm-navigation__default > ul > li > a:hover {color:#ffffff!important;} .stm-header__row_color_top li:hover a {color:#ffffff;} .stm-header__row_color_top .stm-switcher__trigger_default:after {border-top-color:#ffffff;} .stm-header__row_color_top .dropdown-toggle:after {border-top-color:#ffffff!important;}.stm-header__row_color_top:before{background-color:#0068a9;}.stm-header__row_color_center{padding-top:10px;padding-bottom:10px;} .stm-header__row_color_center .stm-icontext__text {color:;} .stm-header__row_color_center a {color:;} .stm-header__row_color_center .dropdown-toggle {color:!important;} .stm-header__row_color_center li:hover > a {color:!important;} .stm-header__row_color_center a:hover, .stm-navigation__default > ul > li > a:hover {color:!important;} .stm-header__row_color_center a > .divider {color:!important;} .stm-header__row_color_center a:hover > .divider {color:!important;} .stm-header__row_color_center li:hover > a > .divider {color:!important;} .stm-header__row_color_center .stm-switcher__trigger_default:after {border-top-color:;} .stm-header__row_color_center .dropdown-toggle:after {border-top-color:!important;}.stm-header__row_color_center:before{}.stm-header__row_color_bottom{} .stm-header__row_color_bottom .stm-icontext__text {color:;} .stm-header__row_color_bottom a {color:;} .stm-header__row_color_bottom .dropdown-toggle {color:!important;} .stm-header__row_color_bottom a:hover, .stm-navigation__default > ul > li > a:hover {color:!important;} .stm-header__row_color_bottom li:hover a {color:;} .stm-header__row_color_bottom .stm-switcher__trigger_default:after {border-top-color:;} .stm-header__row_color_bottom .dropdown-toggle:after {border-top-color:!important;}.stm-header__row_color_bottom:before{}                .stm_hb_mtc,.stm_hb_mtc_h:hover,.stm_hb_mtc_b:before,.stm_hb_mtc_b_h:hover:before,.stm_hb_mtc_a:after,.stm_hb_mtc_a_h:hover:after,.stm_hb_mtc_a_h.active,.mini-cart {color: #000000 !important}
+                            .stm_hb_stc,.stm_hb_stc_h:hover,.stm_hb_stc_a:after,.stm_hb_stc_a_h:hover:after,.stm_hb_stc_b:before,.stm_hb_stc_b_h:hover:before {color: #0068a9 !important}
+                            .stm_hb_ttc,.stm_hb_ttc_h:hover,.stm_hb_ttc_a:after,.stm_hb_ttc_a_h:hover:after,.stm_hb_ttc_b:before,.stm_hb_ttc_b_h:hover:before {color: #c0a062 !important}
+                            .stm_hb_mbc,.stm_hb_mbc_h:hover,.stm_hb_mbc_b:before,.stm_hb_mbc_b_h:hover:before,.stm_hb_mbc_a:after,.stm_hb_mbc_a_h:hover:after,.stm_hb_mbc_h.active,.stm-search .stm_widget_search button[type=submit] {background-color: #000000 !important}
+                            .stm_hb_sbc,.stm_hb_sbc_h:hover,.stm_hb_sbc_a:after,.stm_hb_sbc_a_h:hover:after,.stm_hb_sbc_b:before,.stm_hb_sbc_b_h:hover:before {background-color: #0068a9 !important}
+                            .stm_hb_tbc,.stm_hb_tbc_h:hover,.stm_hb_tbc_h.active,.stm_hb_tbc_a:after,.stm_hb_tbc_a_h:hover:after,.stm_hb_tbc_b:before,.stm_hb_tbc_b_h:hover:before {background-color: #c0a062 !important}
+                            .stm_hb_mbdc,.stm_hb_mbdc_h:hover,.stm_hb_mbdc_b:before,.stm_hb_mbdc_b_h:hover:before,.stm_hb_mbdc_a:after,.stm_hb_mbdc_a_h:hover:after,.stm-search .stm_widget_search .form-control:focus {border-color: #000000 !important}
+                            .stm_hb_sbdc,.stm_hb_sbdc_h:hover,.stm_hb_sbdc_a:after,.stm_hb_sbdc_a_h:hover:after,.stm_hb_sbdc_b:before,.stm_hb_sbdc_b_h:hover:before {border-color: #0068a9 !important}
+                            .stm_hb_tbdc,.stm_hb_tbdc_h:hover,.stm_hb_tbdc_a:after,.stm_hb_tbdc_a_h:hover:after,.stm_hb_tbdc_b:before,.stm_hb_tbdc_b_h:hover:before {border-color: #c0a062 !important}
+            </style>
+<script type="text/javascript">
+    var stm_sticky = '';
+</script>
+
+<div class="stm-header stm-header__hb" id="stm_stm_hb_settings">
+			
+            <div class="stm-header__row_color stm-header__row_color_top elements_in_row_1">
+                <div class="container">
+                    <div class="stm-header__row stm-header__row_top">
+						                                <div class="stm-header__cell stm-header__cell_center">
+									                                            <div class="stm-header__element object241 stm-header__element_">
+												
+
+	<div class="stm-logo">
+		<a href="https://www.zra.org.zm/" title="">
+                            <img width="1873" height="1203" src="./PAYE Calculator – Zambia Revenue Authority_files/ZRA-logo-01.png" class="attachment-full size-full" alt="" style="width:120px">            		</a>
+	</div>
+
+                                              </div>
+										                                            <div class="stm-header__element object243 stm-header__element_">
+												
+    <div class="stm-text fwn">
+        <a href="https://www.zra.org.zm/about-us/"> 
+    <span>About Us</span>
+</a>    </div>
+                                            </div>
+										                                            <div class="stm-header__element object245 stm-header__element_">
+												
+    <div class="stm-text fwn">
+        <a href="https://www.zra.org.zm/tax-payer-charter/"> 
+    <span>Tax Payer Charter</span>
+</a>    </div>
+                                            </div>
+										                                            <div class="stm-header__element object247 stm-header__element_">
+												
+    <div class="stm-text fwn">
+        <a href="https://www.zra.org.zm/tenders/"> 
+    <span>Tenders</span>
+</a>    </div>
+                                            </div>
+										                                            <div class="stm-header__element object574 stm-header__element_">
+												
+    <div class="stm-text fwn">
+        <a href="https://careers.zra.org.zm/ArutiHRM/Career.aspx?ext=7&amp;cc=oW84tNAI80Y%3d"> 
+    <span>Vacancies</span>
+</a>    </div>
+                                            </div>
+										                                            <div class="stm-header__element object326 stm-header__element_">
+												
+    <div class="stm-text fwn">
+        <a href="https://www.zra.org.zm/careers/"> 
+    <span>Careers</span>
+</a>    </div>
+                                            </div>
+										                                            <div class="stm-header__element object472 stm-header__element_">
+												
+    <div class="stm-text fwn">
+        <a href="https://www.zra.org.zm/video-tutorials/"> 
+    <span>Tutorials</span>
+</a>    </div>
+                                            </div>
+										                                            <div class="stm-header__element object253 stm-header__element_">
+												
+    <div class="stm-text fwn">
+        <a href="https://www.zra.org.zm/contact-us/"> 
+    <span>Contact Us</span>
+</a>    </div>
+                                            </div>
+										                                            <div class="stm-header__element object257 stm-header__element_">
+												
+    <div class="stm-text fwb">
+        <a href="https://www.zra.org.zm/zra-vehicle-data/"> 
+    <span>Motor Vehicle Search</span>
+</a>    </div>
+                                            </div>
+										                                            <div class="stm-header__element object259 stm-header__element_btn_solid">
+												
+    <a href="https://portal.zra.org.zm/" class="stm_btn btn_icon-left btn_solid stm_hb_mbc stm_hb_sbc_h">
+                    <i class="btn__icon stm-user"></i>
+                <span class="btn__text">LOGIN</span>
+            </a>
+
+                                            </div>
+										                                </div>
+							                    </div>
+                </div>
+            </div>
+				
+            <div class="stm-header__row_color stm-header__row_color_center elements_in_row_1">
+                <div class="container">
+                    <div class="stm-header__row stm-header__row_center">
+						                                <div class="stm-header__cell stm-header__cell_center">
+									                                            <div class="stm-header__element object236 stm-header__element_default">
+												
+
+    <div class="stm-navigation heading_font stm-navigation__default stm-navigation__default stm-navigation__none stm-navigation__">
+        
+        <ul>
+			<li id="menu-item-6560" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-6560"><a href="https://www.zra.org.zm/">home</a></li>
+<li id="menu-item-105" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-105 stm_megamenu stm_megamenu__boxed stm_megamenu_4 href_empty"><a href="https://www.zra.org.zm/calculate-paye/#">Registrations<span class="stm_mobile__dropdown"></span></a>
+<ul class="sub-menu">
+	<li id="menu-item-110" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-110 stm_col_width_default stm_mega_cols_inside_default href_empty"><a href="https://www.zra.org.zm/calculate-paye/#">Individual<span class="stm_mobile__dropdown"></span></a>
+	<ul class="sub-menu">
+		<li id="menu-item-107" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-107 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/faq"><i class="stm_megaicon fa fa-question-circle"></i>What is a TPIN?</a></li>
+		<li id="menu-item-108" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-108 stm_mega_second_col_width_default"><a target="_blank" href="https://portal.zra.org.zm/"><i class="stm_megaicon fa fa-users"></i>Get a TPIN</a></li>
+		<li id="menu-item-7127" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-7127 stm_mega_second_col_width_default"><a href="https://portal.zra.org.zm/searchTaxpayer"><i class="stm_megaicon fa fa-search"></i>Taxpayer Search</a></li>
+	</ul>
+</li>
+	<li id="menu-item-113" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-113 stm_col_width_default stm_mega_cols_inside_default href_empty"><a href="https://www.zra.org.zm/calculate-paye/#">Business<span class="stm_mobile__dropdown"></span></a>
+	<ul class="sub-menu">
+		<li id="menu-item-7129" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-7129 stm_mega_second_col_width_default"><a href="https://portal.zra.org.zm/"><i class="stm_megaicon fa fa-group"></i>Get a TPIN</a></li>
+		<li id="menu-item-7128" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-7128 stm_mega_second_col_width_default"><a href="https://portal.zra.org.zm/searchTaxpayer#!"><i class="stm_megaicon fa fa-search"></i>Taxpayer Search</a></li>
+		<li id="menu-item-7132" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-7132 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/business-registration-requirements/"><i class="stm_megaicon fa fa-pencil"></i>Requirements</a></li>
+	</ul>
+</li>
+	<li id="menu-item-8903" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-8903 stm_col_width_default stm_mega_cols_inside_default href_empty"><a href="https://www.zra.org.zm/calculate-paye/#">Tax Education<span class="stm_mobile__dropdown"></span></a>
+	<ul class="sub-menu">
+		<li id="menu-item-9049" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9049 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/tax-webinars/">Tax Webinars</a></li>
+	</ul>
+</li>
+</ul>
+</li>
+<li id="menu-item-133" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-133 stm_megamenu stm_megamenu__boxed stm_megamenu_default href_empty"><a href="https://www.zra.org.zm/calculate-paye/#">Business<span class="stm_mobile__dropdown"></span></a>
+<ul class="sub-menu">
+	<li id="menu-item-124" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-124 stm_col_width_default stm_mega_cols_inside_default href_empty"><a href="https://www.zra.org.zm/calculate-paye/#">Agents<span class="stm_mobile__dropdown"></span></a>
+	<ul class="sub-menu">
+		<li id="menu-item-125" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-125 stm_mega_second_col_width_default"><a target="_blank" href="https://elicensing.zra.org.zm:8446/licensing/"><i class="stm_megaicon fa fa-users"></i>Customs Electronic Licensing</a></li>
+		<li id="menu-item-126" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-126 stm_mega_second_col_width_default"><a target="_blank" href="https://asycuda.zra.org.zm/"><i class="stm_megaicon fa fa-user"></i>Download Asycudaworld</a></li>
+	</ul>
+</li>
+	<li id="menu-item-136" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-136 stm_col_width_default stm_mega_cols_inside_default href_empty"><a href="https://www.zra.org.zm/calculate-paye/#">Tax Information<span class="stm_mobile__dropdown"></span></a>
+	<ul class="sub-menu">
+		<li id="menu-item-138" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-138 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm//tax-information/#turnover-tax"><i class="stm_megaicon fa fa-info-circle"></i>Turnover Tax</a></li>
+		<li id="menu-item-139" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-139 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/tax-information/#presumptive-tax"><i class="stm_megaicon fa fa-info-circle"></i>Presumptive Tax</a></li>
+		<li id="menu-item-140" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-140 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/tax-information/#wht"><i class="stm_megaicon fa fa-info-circle"></i>Withholding Tax</a></li>
+		<li id="menu-item-141" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-141 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/tax-information/#income-tax"><i class="stm_megaicon fa fa-info-circle"></i>Income Tax</a></li>
+		<li id="menu-item-142" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-142 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/tax-information/#VAT"><i class="stm_megaicon fa fa-info-circle"></i>Value Added Tax</a></li>
+		<li id="menu-item-143" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-143 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/tax-information/#paye"><i class="stm_megaicon fa fa-info-circle"></i>Pay As You Earn</a></li>
+		<li id="menu-item-144" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-144 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/tax-information/">All Taxes &gt;&gt;</a></li>
+	</ul>
+</li>
+	<li id="menu-item-145" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-145 stm_col_width_default stm_mega_cols_inside_default href_empty"><a href="https://www.zra.org.zm/calculate-paye/#">Returns And Compliance<span class="stm_mobile__dropdown"></span></a>
+	<ul class="sub-menu">
+		<li id="menu-item-146" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-146 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/faq/#returns"><i class="stm_megaicon fa fa-question-circle"></i>What is a return?</a></li>
+		<li id="menu-item-147" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-147 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/faq/#returns"><i class="stm_megaicon fa fa-road"></i>How to file a return</a></li>
+		<li id="menu-item-112" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-112 stm_mega_second_col_width_default"><a target="_blank" href="https://portal.zra.org.zm/"><i class="stm_megaicon fa fa-file-text"></i>File My Return</a></li>
+		<li id="menu-item-153" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-153 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/faq/#returns"><i class="stm_megaicon fa fa-question-circle"></i>Why file a return?</a></li>
+		<li id="menu-item-148" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-148 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/penalties/"><i class="stm_megaicon fa fa-calendar"></i>When is my return due?</a></li>
+		<li id="menu-item-149" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-149 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/penalties/"><i class="stm_megaicon fa fa-briefcase"></i>Penalties</a></li>
+		<li id="menu-item-150" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-150 stm_mega_second_col_width_default"><a target="_blank" href="https://eservices.zra.org.zm/login.htm?actionCode=newLoginPage"><i class="stm_megaicon fa fa-files-o"></i>Apply for a penalty waiver</a></li>
+	</ul>
+</li>
+	<li id="menu-item-151" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-151 stm_col_width_default stm_mega_cols_inside_default href_empty"><a href="https://www.zra.org.zm/calculate-paye/#">Payments<span class="stm_mobile__dropdown"></span></a>
+	<ul class="sub-menu">
+		<li id="menu-item-152" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-152 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/faq/#payments"><i class="stm_megaicon fa fa-question-circle"></i>What is e-Payment?</a></li>
+		<li id="menu-item-154" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-154 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/faq/#payments"><i class="stm_megaicon fa fa-question-circle"></i>What is a PRN?</a></li>
+		<li id="menu-item-865" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-865 stm_mega_second_col_width_default"><a target="_blank" href="https://portal.zra.org.zm/generatePRN"><i class="stm_megaicon fa fa-500px"></i>Generate PRN</a></li>
+		<li id="menu-item-155" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-155 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/faq/#payments"><i class="stm_megaicon fa fa-files-o"></i>What are liability types?</a></li>
+		<li id="menu-item-156" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-156 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/faq/#payments"><i class="stm_megaicon fa fa-road"></i>How to make a payment</a></li>
+		<li id="menu-item-114" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-114 stm_mega_second_col_width_default"><a target="_blank" href="http://pay%20through%20netbanking/"><i class="stm_megaicon fa fa-money"></i>Pay Through Netbanking</a></li>
+		<li id="menu-item-8091" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8091 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/payment-due-dates/"><i class="stm_megaicon stm-stm14_calendar"></i>Payment Due Dates</a></li>
+	</ul>
+</li>
+</ul>
+</li>
+<li id="menu-item-903" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-903 stm_megamenu stm_megamenu__boxed stm_megamenu_default href_empty"><a href="https://www.zra.org.zm/calculate-paye/#">Customs<span class="stm_mobile__dropdown"></span></a>
+<ul class="sub-menu">
+	<li id="menu-item-8803" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-8803 stm_col_width_4 stm_mega_cols_inside_default href_empty"><a href="https://www.zra.org.zm/calculate-paye/#">Automation of Air Cargo Courier Manifest<span class="stm_mobile__dropdown"></span></a>
+	<ul class="sub-menu">
+		<li id="menu-item-8804" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8804 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/wp-content/uploads/2024/02/ASYCUDA_IATA_Cargo_XML_Filing_Guidance_Version_Zambia.pdf"><i class="stm_megaicon fa fa-book"></i>ASYCUDA IATA Cargo XML Filing Guidance</a></li>
+		<li id="menu-item-8805" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8805 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/wp-content/uploads/2024/02/Aircargo-Manifest-User-Application-form.pdf"><i class="stm_megaicon stm-amsterdam-file"></i>Air Cargo Manifest User Application Form</a></li>
+		<li id="menu-item-8806" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8806 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/wp-content/uploads/2024/02/WEB-SERVICES-IATA-CXML-USER-GUIDE-ZRA.pdf"><i class="stm_megaicon fa fa-file-code-o"></i>Web Services IATA CXML User Guide</a></li>
+	</ul>
+</li>
+	<li id="menu-item-9076" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-9076 stm_col_width_3 stm_mega_cols_inside_default href_empty"><a href="https://www.zra.org.zm/calculate-paye/#">Advance Tariff Ruling (ATR)<span class="stm_mobile__dropdown"></span></a>
+	<ul class="sub-menu">
+		<li id="menu-item-9074" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-9074 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/wp-content/uploads/2025/04/A_guide_to_the_General_Public_on_Advance_Tariff_Ruling.pdf">ATR Guide</a></li>
+		<li id="menu-item-9075" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-9075 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/wp-content/uploads/2025/04/ATR_Online_Brochure.pdf">ATR Brochure</a></li>
+		<li id="menu-item-9073" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-9073 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/wp-content/uploads/2025/04/ATR-GUIDE-TO-CLASSIFICATION-OF-MACHINES-OR-COMBINATIONS-OF-MACHINES.pdf">ATR Classification of Machines</a></li>
+	</ul>
+</li>
+	<li id="menu-item-923" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-923 stm_col_width_5 stm_mega_cols_inside_default href_empty"><a href="https://www.zra.org.zm/calculate-paye/#">Customs Information<span class="stm_mobile__dropdown"></span></a>
+	<ul class="sub-menu">
+		<li id="menu-item-8970" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8970 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/wp-content/uploads/2024/11/JICA-ENDLINE-TIME-MEASUREMENT-SURVEY-02Nov2024-MS.pdf">Chirundu Kazungula Endline Time Release Study</a></li>
+		<li id="menu-item-8380" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8380 stm_mega_second_col_width_default"><a href="https://portal-customs.zra.org.zm/"><i class="stm_megaicon stm-ankara-user"></i>Customs Portal</a></li>
+		<li id="menu-item-8866" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8866 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/download/user-guidelines-for-air-cargo-freight-forwarders/?wpdmdl=8865&amp;masterkey=GmcNWkm1zO5Nu5AaJa0BYCOyZuHqbOLRoPNBcP8aRCU0-EMBAXsaNVAh2_TJ-LuSdj1quryxoRbjS1q2zAIF2z3BNC8pDwanyybbGHkjG5c"><i class="stm_megaicon stm-amsterdam-file"></i>User Guidelines for AIR CARGO FREIGHT FORWARDERS</a></li>
+		<li id="menu-item-8867" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8867 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/download/user-guidelines-for-the-aircargo-express-declaration/?wpdmdl=8864&amp;masterkey=e01xF4VadTn9TqMFhQkNzcjZyedtp0_7vCkmpMNl97QBULaw4MQaw21-RGZR3ZG_KCho0Pm7hhxei2xz8DWYNF-eAS3dXggbw8pixEi6cXY"><i class="stm_megaicon stm-amsterdam-file"></i>User Guidelines for the Air Cargo Express Declaration</a></li>
+		<li id="menu-item-8829" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8829 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/download/user-guidelines-for-processing-payment-for-road-tolls-april-2024/?wpdmdl=8827&amp;masterkey=hkeWEH2uxFww79Y4lXpEwdzFy2HcAP4SGrFQdqlKmQZDqyyGKP-WavtJDUaFzUEMGIiXp9jU_4Ye6OhRqJfZl1zwGCOYUHFqg-8_4sO27z8"><i class="stm_megaicon stm-ankara-case"></i>User Guidelines for Processing Payment for Road Tolls</a></li>
+		<li id="menu-item-8831" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8831 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/download/user-guidelines-for-generation-of-the-miscellaneous-prn-april-2024/?wpdmdl=8830&amp;masterkey=c3DOY8EhOnJBrFbltN67CedKHgK_XdYRS94bS-Dq2pspA7G0ttf_4VRHO09zNVccxr6ojA5yePUJO-RQJb7SlUeQrrsmBagD3b2aTcTusrc"><i class="stm_megaicon stm-ankara-save-money"></i>User Guidelines for Generation of the Miscellaneous PRN</a></li>
+		<li id="menu-item-8602" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8602 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/download/documentation-requirements-for-clearing-agents-licensing/?wpdmdl=8935&amp;masterkey=CFwhOQ7m2LysTJBXTECmofbKhfE3Rr6Xnc0lgwKvjSi-HwYx83OT1vOYTRMr4reqAFNQwM6r2SzpWuewUDnO34_W6Xjx1W0t9V_PaVJl5wE"><i class="stm_megaicon stm-ankara-case"></i>Documentation Requirements for Licensing</a></li>
+		<li id="menu-item-8796" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8796 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/wp-content/uploads/2024/02/User-Guide-for-the-Integrated-Border-Declaration-Form-Process-on-the-Customs-Portal-and-TaxOnApp.pdf"><i class="stm_megaicon fa fa-book"></i>User Guide for the Integrated Border Declaration Form</a></li>
+		<li id="menu-item-8375" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8375 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/wp-content/uploads/2022/11/APPLICATION-PROCEDURE-FOR-TAX-AMNESTY-FOR-CUSTOMS.pdf"><i class="stm_megaicon fa fa-balance-scale"></i>Customs Tax Amnesty</a></li>
+		<li id="menu-item-7896" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-7896 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/wp-content/uploads/2026/02/National-Tariff-Book-JANUARY-2026-1.pdf"><i class="stm_megaicon fa fa-book"></i>Customs Tariff Book</a></li>
+		<li id="menu-item-7843" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-7843 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/wp-content/uploads/2021/11/Motor-Vehicle-Conveyance.pdf"><i class="stm_megaicon fa fa-car"></i>Motor Vehicle Conveyance</a></li>
+		<li id="menu-item-7720" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-7720 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/wp-content/uploads/2021/11/CACP-Application-form-revised-Nov2021.pdf"><i class="stm_megaicon fa fa-align-center"></i>CACP Application Form</a></li>
+		<li id="menu-item-7687" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-7687 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/wp-content/uploads/2021/09/Inland-processing-of-exports-process-flow.pdf"><i class="stm_megaicon fa fa-truck"></i>Inland Processing of Exports</a></li>
+		<li id="menu-item-7657" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-7657 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/wp-content/uploads/2021/09/ZRA-Clearing-Agents-Application-Form-CE-34.pdf"><i class="stm_megaicon fa fa-align-justify"></i>Clearing Agents Application Form CE 34</a></li>
+		<li id="menu-item-8094" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8094 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/appointment-of-clearing-agents-2/"><i class="stm_megaicon fa fa-briefcase"></i>Appointment of Clearing Agents</a></li>
+		<li id="menu-item-8092" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8092 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/wp-content/uploads/2023/12/Clearing-Agents-Management-Module-User-Guide-Nov-2023.pdf"><i class="stm_megaicon fa fa-book"></i>Clearing Agents Management Module</a></li>
+		<li id="menu-item-905" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-905 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/?page_id=800"><i class="stm_megaicon fa fa-calculator"></i>Importation/Exportation Duty Rates</a></li>
+		<li id="menu-item-908" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-908 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/exportation-of-goods"><i class="stm_megaicon fa fa-cubes"></i>Exportation Of Goods</a></li>
+		<li id="menu-item-910" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-910 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/goods-in-transit"><i class="stm_megaicon fa fa-bus"></i>Goods In Transit</a></li>
+		<li id="menu-item-911" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-911 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/importation-of-foreign-registered-motor-vehicles-for-visitors,-tourists-and-travellers"><i class="stm_megaicon fa fa-bus"></i>Importation Of Foreign Registered Motor Vehicles For Visitors, Tourists and Travelers</a></li>
+		<li id="menu-item-912" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-912 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/importation-of-goods"><i class="stm_megaicon fa fa-xing-square"></i>Importation Of Goods</a></li>
+		<li id="menu-item-914" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-914 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/rules-for-classification-of-goods"><i class="stm_megaicon fa fa-bars"></i>Rules For Classification Of Goods</a></li>
+		<li id="menu-item-916" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-916 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/temporary-importations"><i class="stm_megaicon fa fa-bitbucket"></i>Temporary Importations</a></li>
+		<li id="menu-item-917" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-917 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/tax-incentives"><i class="stm_megaicon fa fa-book"></i>Tax Incentives</a></li>
+		<li id="menu-item-919" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-919 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/trade-facilitation-tools"><i class="stm_megaicon fa fa-arrows-alt"></i>Trade Facilitation Tools</a></li>
+		<li id="menu-item-920" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-920 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/transit-procedures"><i class="stm_megaicon fa fa-angle-double-up"></i>Transit Procedures</a></li>
+		<li id="menu-item-921" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-921 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/valuation-of-goods"><i class="stm_megaicon fa fa-calculator"></i>Valuation Of Goods</a></li>
+		<li id="menu-item-940" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-940 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/motor-vehicle-tax-calculator/"><i class="stm_megaicon fa fa-car"></i>Motor Vehicle Tax Calculator</a></li>
+		<li id="menu-item-904" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-904 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/clearing-agents/"><i class="stm_megaicon fa fa-briefcase"></i>Clearing Agents</a></li>
+		<li id="menu-item-1159" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1159 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/download/clearing-agents-list-may-31-2024/?wpdmdl=8875&amp;masterkey=dl9UEl99rxjen7NwXDxuz4L6Nt2HLdPutiRpLxcDXVBlU2gVLWckLzYpODIL7AgGf8ClqUj1lCCsTGGhfJBEOfezl1CmnAbwaIuhBqr-llI"><i class="stm_megaicon fa fa-align-justify"></i>Clearing Agents List</a></li>
+	</ul>
+</li>
+</ul>
+</li>
+<li id="menu-item-7976" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-7976"><a href="https://www.zra.org.zm/tax-information/tax-information-details/">Publications</a></li>
+<li id="menu-item-8654" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8654"><a href="https://www.zra.org.zm/statistics/">Statistics</a></li>
+<li id="menu-item-8881" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8881"><a href="https://portal.zra.org.zm/login">Tax Portal</a></li>
+<li id="menu-item-7112" class="menu-item menu-item-type-custom menu-item-object-custom current-menu-ancestor menu-item-has-children menu-item-7112 stm_megamenu stm_megamenu__boxed stm_megamenu_3 href_empty"><a href="https://www.zra.org.zm/calculate-paye/#">Tax Tools<span class="stm_mobile__dropdown"></span></a>
+<ul class="sub-menu">
+	<li id="menu-item-7116" class="menu-item menu-item-type-custom menu-item-object-custom current-menu-ancestor current-menu-parent menu-item-has-children menu-item-7116 stm_col_width_3 stm_mega_cols_inside_default href_empty"><a href="https://www.zra.org.zm/calculate-paye/#">Tax Tools<span class="stm_mobile__dropdown"></span></a>
+	<ul class="sub-menu">
+		<li id="menu-item-7113" class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item menu-item-7113 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/calculate-paye/" aria-current="page"><i class="stm_megaicon fa fa-calculator"></i>PAYE Calculator</a></li>
+		<li id="menu-item-8352" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8352 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/legacy-tot-calculator/"><i class="stm_megaicon fa fa-calculator"></i>Legacy TOT Calculator</a></li>
+		<li id="menu-item-7114" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-7114 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/motor-vehicle-tax-calculator/"><i class="stm_megaicon fa fa-car"></i>Motor Vehicle Calculator</a></li>
+		<li id="menu-item-9036" class="menu-item menu-item-type-post_type menu-item-object-wpdmpro menu-item-9036 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/download/revised-used-motor-vehicle-specific-duty-rates-2026/"><i class="stm_megaicon fa fa-car"></i>Revised Motor Vehicle Specific Duty Rates 2025</a></li>
+		<li id="menu-item-7118" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-7118 stm_mega_second_col_width_default"><a href="https://portal.zra.org.zm/searchTaxpayer"><i class="stm_megaicon fa fa-search"></i>Taxpayer Search</a></li>
+	</ul>
+</li>
+</ul>
+</li>
+<li id="menu-item-8705" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-8705 stm_megamenu stm_megamenu__boxed stm_megamenu_12 href_empty"><a href="https://www.zra.org.zm/calculate-paye/#">Smart Invoice<span class="stm_mobile__dropdown"></span></a>
+<ul class="sub-menu">
+	<li id="menu-item-8711" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-8711 stm_col_width_5 stm_mega_cols_inside_default href_empty"><a href="https://www.zra.org.zm/calculate-paye/#">Information<span class="stm_mobile__dropdown"></span></a>
+	<ul class="sub-menu">
+		<li id="menu-item-9256" class="menu-item menu-item-type-post_type menu-item-object-wpdmpro menu-item-9256 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/download/smart-invoice-june-2025-bulletin/"><i class="stm_megaicon fa fa-newspaper-o"></i>Smart Invoice June 2025 Bulletin</a></li>
+		<li id="menu-item-8877" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8877 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/download/electronic-invoicing-system-practice-note/?wpdmdl=8876&amp;masterkey=-8Va4OcBOAT07qX2O6IHuZxkCNI_nBVaZkuHj57U1j8RSYacNPGXZN2Sxti672Y32DK0ByYosWwirC6ULg-0R6KU7T-Uxb_I-7KiEjrLRzg"><i class="stm_megaicon stm-amsterdam-file"></i>Practice Note No 2 of 2024 – Smart Invoice</a></li>
+		<li id="menu-item-8725" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8725 stm_mega_second_col_width_default"><a href="https://siportal.zra.org.zm/"><i class="stm_megaicon stm-person-globe"></i>Smart Invoice Portal</a></li>
+		<li id="menu-item-8706" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8706 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/wp-content/uploads/2025/06/SMART-INVOICE-FAQs-MAY-2025.pdf"><i class="stm_megaicon fa fa-question"></i>FAQs</a></li>
+		<li id="menu-item-9189" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-9189 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/wp-content/uploads/2025/06/SMART-INVOICE-COMMON-ERRORS-AND-SOLUTIONS.pdf"><i class="stm_megaicon stm-check"></i>Common Errors and Solutions</a></li>
+		<li id="menu-item-8755" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8755 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/smart-invoice-learn-more/"><i class="stm_megaicon fa fa-info"></i>Learn More</a></li>
+		<li id="menu-item-9044" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9044 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/smart-invoice-registration-guide/"><i class="stm_megaicon fa fa-laptop"></i>Smart Invoice Registration Guide</a></li>
+		<li id="menu-item-8853" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8853 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/smart-invoice-learn-more/#contact-smart-invoice"><i class="stm_megaicon stm-email"></i>Contact Us</a></li>
+	</ul>
+</li>
+	<li id="menu-item-8735" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-8735 stm_col_width_3 stm_mega_cols_inside_default href_empty"><a href="https://www.zra.org.zm/calculate-paye/#">User Manuals &amp; Forms<span class="stm_mobile__dropdown"></span></a>
+	<ul class="sub-menu">
+		<li id="menu-item-8736" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8736 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/wp-content/uploads/2024/01/Smart-Invoice-Taxpayer-Portal-User-Manual.pdf">Taxpayer Portal</a></li>
+		<li id="menu-item-8737" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8737 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/wp-content/uploads/2025/07/Online-User-Manual.pdf">Online Portal</a></li>
+		<li id="menu-item-8738" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8738 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/wp-content/uploads/2024/01/Smart-Invoice-Mobile-Application-User-Manual.pdf">Mobile App</a></li>
+		<li id="menu-item-8739" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8739 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/wp-content/uploads/2025/07/Smart-Invoice-Desktop-Tablet.pdf">Desktop, Laptop &amp; Tablet</a></li>
+		<li id="menu-item-8787" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8787 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/wp-content/uploads/2024/02/Commitment-Form_Smart_Invoice_1_2.pdf">Commitment Form</a></li>
+		<li id="menu-item-9167" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-9167 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/wp-content/uploads/2025/05/Step-by-Step-Guide-on-How-to-Upload-Offline-Invoices.pdf">Guide to Upload Offline Invoices</a></li>
+		<li id="menu-item-8912" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8912 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/wp-content/uploads/2024/07/ItemBulkUpload_With_Prod-Class-Name.xlsx">Bulk Item Upload Template</a></li>
+	</ul>
+</li>
+	<li id="menu-item-8772" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-8772 stm_col_width_4 stm_mega_cols_inside_default href_empty"><a href="https://www.zra.org.zm/calculate-paye/#">Integrations<span class="stm_mobile__dropdown"></span></a>
+	<ul class="sub-menu">
+		<li id="menu-item-8924" class="menu-item menu-item-type-post_type menu-item-object-wpdmpro menu-item-8924 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/download/approved-vendor-list/"><i class="stm_megaicon fa fa-list"></i>Approved Vendor List</a></li>
+		<li id="menu-item-8812" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8812 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/wp-content/uploads/2024/03/Smart-Invoice-VSDC-Service-Sign-Up-Guide.pdf"><i class="stm_megaicon fa fa-file"></i>VSDC sign-up guide</a></li>
+		<li id="menu-item-8847" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8847 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/wp-content/uploads/2025/06/VSDC-API-Specification-Document-v1.0.8.pdf"><i class="stm_megaicon stm-docs7"></i>VSDC API Specification</a></li>
+		<li id="menu-item-8845" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8845 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/wp-content/uploads/2024/05/UNSPSC-Classification-Codes.xlsx"><i class="stm_megaicon fa fa-product-hunt"></i>Item Classification Codes</a></li>
+		<li id="menu-item-8846" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8846 stm_mega_second_col_width_default"><a href="https://www.zra.org.zm/wp-content/uploads/2024/05/Smart-Invoice-VSDC-Developers-Self-Check-list.xlsx"><i class="stm_megaicon fa fa-check-square-o"></i>Developer Checklist</a></li>
+		<li id="menu-item-8771" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8771 stm_mega_second_col_width_default"><a href="https://sandboxportal.zra.org.zm/"><i class="stm_megaicon stm-ankara-user"></i>Sandbox Portal</a></li>
+	</ul>
+</li>
+</ul>
+</li>
+<li id="menu-item-8891" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-8891 stm_megamenu stm_megamenu__boxed stm_megamenu_1 href_empty"><a href="https://www.zra.org.zm/calculate-paye/#">Taxpayer Relations<span class="stm_mobile__dropdown"></span></a>
+<ul class="sub-menu">
+	<li id="menu-item-8892" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8892 stm_col_width_12 stm_mega_cols_inside_default"><a href="https://crm.zra.org.zm/chatbox/">Live Chat with Agent</a></li>
+	<li id="menu-item-8893" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8893 stm_col_width_12 stm_mega_cols_inside_default"><a href="https://crm.zra.org.zm/zra/customer_login.php">Login To Customer Service Portal</a></li>
+</ul>
+</li>
+        </ul>
+
+
+		
+    </div>
+
+                                            </div>
+										                                            <div class="stm-header__element object238 stm-header__element_">
+												
+<div class="stm-search stm-search_style_1">
+    <div class="stm_widget_search">
+        <div class="stm_widget_search_button"><i class="fa fa-search"></i></div>
+        <div class="search_wrapper hidden">
+            <div class="hb_search_form_wrap"></div>
+            <div class="hb_search_form">
+                <form method="get" class="search-form" action="https://www.zra.org.zm/">
+	<input type="search" class="form-control" placeholder="Search..." value="" name="s">
+	<button type="submit"><i class="fa fa-search"></i></button>
+</form>            </div>
+        </div>
+    </div>
+</div>
+
+<script type="text/javascript">
+    jQuery(document).ready(function ($) {
+        "use strict";
+        $(".stm_widget_search_button").on('click', function(){
+            $(this).parents('.stm-header__row_color').css('z-index', '100');
+            $(this).parent().addClass('active');
+        });
+        $(".hb_search_form_wrap").on('click', function(){
+            $(this).parents('.stm-header__row_color').css('z-index', '20');
+            $('.search_wrapper').parent().removeClass('active');
+        });
+    });
+</script>                                            </div>
+										                                </div>
+							                    </div>
+                </div>
+            </div>
+				</div>
+
+
+
+<div class="stm-header__overlay"></div>
+
+<div class="stm_mobile__header">
+    <div class="container">
+        <div class="stm_flex stm_flex_center stm_flex_last stm_flex_nowrap">
+                            <div class="stm_mobile__logo">
+                    <a href="https://www.zra.org.zm/" title="Home">
+                        <img src="./PAYE Calculator – Zambia Revenue Authority_files/cropped-cropped-zra_logo_bird-02.png" alt="Site Logo">
+                    </a>
+                </div>
+                        <div class="stm_mobile__switcher stm_flex_last js_trigger__click" data-element=".stm-header, .stm-header__overlay" data-toggle="false">
+                <span class="stm_hb_mbc"></span>
+                <span class="stm_hb_mbc"></span>
+                <span class="stm_hb_mbc"></span>
+            </div>
+        </div>
+    </div>
+</div>                    </header>
+        <div id="main">
+                        <div class="container">
+
+	<div class="content-area">
+
+		<article id="post-894" class="post-894 page type-page status-publish hentry">
+
+	<div class="entry-content">
+					<div class="text_block wpb_text_column clearfix">
+				
+<p><iframe style="width: 100%; min-height: 1000px; border: none;" src="./PAYE Calculator – Zambia Revenue Authority_files/saved_resource.html"></iframe></p>
+			</div>
+					</div>
+	
+</article>
+	</div>
+
+    </div> <!--.container-->
+    </div> <!--#main-->
+    </div> <!--.content_wrapper-->
+        
+        <footer id="footer" class="footer style_1">
+            
+                                                <div class="widgets_row">
+                        <div class="container">
+                            <div class="footer_widgets">
+                                <div class="row">
+                                                                            <div class="col-lg-4 col-md-4 col-sm-6 col-xs-12">
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <section id="contacts-3" class="widget widget_contacts"><h4 class="widget_title no_stripe">Contact us</h4><ul class="stm_list-duty heading-font"><li class="widget_contacts_address"><div class="icon"><i class="stm-location-2"></i></div><div class="text">Plot No 1704 Kalambo Road / Villa Elizabetha, Lusaka</div></li><li class="widget_contacts_phone"><div class="icon"><i class="stm-iphone"></i></div><div class="text">4111</div></li><li class="widget_contacts_email"><div class="icon"><i class="stm-email"></i></div><div class="text"><a href="mailto:advice@zra.org.zm">advice@zra.org.zm</a><br><a href="mailto:"></a></div></li></ul></section>                                        </div>
+                                                                            <div class="col-lg-4 col-md-4 col-sm-6 col-xs-12">
+                                                                                        <section id="custom_html-4" class="widget_text widget widget_custom_html"><h4 class="widget_title no_stripe">Other Links</h4><div class="textwidget custom-html-widget"><style>
+	.footer__useful-link > a {
+		color: #fff;
+	}
+</style>
+
+<ul class="footer__useful-links">
+	<li class="footer__useful-link"><a href="https://clients-zra.inshuwa.com/" target="_blank">Buy Insurance</a></li>
+	<li class="footer__useful-link"><a href="https://www.napsa.co.zm/" target="_blank">National Pension Scheme Authority</a></li>
+	<li class="footer__useful-link"><a href="https://www.boz.zm/" target="_blank">Bank of Zambia (BOZ)</a></li>
+	<li class="footer__useful-link"><a href="https://www.pacra.org.zm/" target="_blank">Patent and Company Registration Agency</a></li>
+	<li class="footer__useful-link"><a href="https://www.mof.gov.zm/" target="_blank">Ministry of Finance</a></li>
+	<li class="footer__useful-link"><a href="https://www.mcti.gov.zm/" target="_blank">Ministry of Commerce Trade and Industry</a></li>
+	<li class="footer__useful-link"><a href="https://www.zambiatradeportal.gov.zm/" target="_blank">Zambia Trade Portal</a></li>
+	<li class="footer__useful-link"><a href="http://www.zda.org.zm/" target="_blank">Zambia Development Agency</a></li>
+	<li class="footer__useful-link"><a href="https://www.comesa.int/" target="_blank">Common Market for Eastern and Southern Africa</a></li>
+	<li class="footer__useful-link"><a href="http://www.wcoomd.org/" target="_blank">World Customs Organisation</a></li>
+	<li class="footer__useful-link"><a href="https://www.wto.org/" target="_blank">World Trade Organisation</a></li>
+	<li class="footer__useful-link"><a href="https://www.sadc.int/" target="_blank">Southern African Development Community</a></li>
+	<li class="footer__useful-link"><a href="https://www.oecd.org/" target="_blank">Organisation for Economic Co-operation and Development</a></li>
+	
+	
+</ul></div></section>                                        </div>
+                                                                            <div class="col-lg-4 col-md-4 col-sm-6 col-xs-12">
+                                                                                        <section id="socials-2" class="widget widget_socials"><h4 class="widget_title no_stripe">Social Media</h4><div class="socials_widget_wrapper socials"><ul class="widget_socials list-unstyled clearfix">				<li>
+					<a href="https://www.facebook.com/ZambiaRevenueAuthority/">
+						<i class="fa fa-facebook"></i>
+					</a>
+				</li>
+							<li>
+					<a href="https://twitter.com/ZambiaRevenue">
+						<i class="fa fa-twitter"></i>
+					</a>
+				</li>
+							<li>
+					<a href="https://www.instagram.com/zambiarevenue/">
+						<i class="fa fa-instagram"></i>
+					</a>
+				</li>
+							<li>
+					<a href="https://www.linkedin.com/company/zambia-revenue-authority-zra">
+						<i class="fa fa-linkedin"></i>
+					</a>
+				</li>
+							<li>
+					<a href="https://www.youtube.com/channel/UCl33kV0hh-0mrNSl4aPJM_A">
+						<i class="fa fa-youtube"></i>
+					</a>
+				</li>
+			
+			</ul></div></section><section id="custom_html-9" class="widget_text widget widget_custom_html"><div class="textwidget custom-html-widget"><script defer="">
+  var isChatbotActive = false;
+ 
+  window.addEventListener('message', function (event) {
+    if (event.data.type === 'resize') {
+      isChatbotActive = !isChatbotActive;
+      var chatbotIframe = document.getElementById('chatbotIframe');
+      chatbotIframe.style.height = isChatbotActive ? '100dvh' : ''; // Set height to full viewport height when active
+      chatbotIframe.style.width = isChatbotActive ? '100dvw' : ''; // Set width to full viewport width when active
+    }
+  });
+</script>
+<iframe id="chatbotIframe" src="./PAYE Calculator – Zambia Revenue Authority_files/saved_resource(1).html" allow="" allowfullscreen="" style="position: fixed; bottom: 0; right: 0; border: none; z-index: 9999999;"></iframe></div></section>                                        </div>
+                                                                    </div>
+                            </div>
+                        </div>
+                    </div>
+                            
+                            <div class="copyright_row">
+                    <div class="container">
+                        <div class="copyright_row_wr">
+                                                                                                <div class="socials">
+                                        <ul>
+                                                                                            <li>
+                                                    <a href="https://www.facebook.com/ZambiaRevenueAuthority/" target="_blank" class="social-facebook">
+                                                        <i class="fa fa-facebook"></i>
+                                                    </a>
+                                                </li>
+                                                                                            <li>
+                                                    <a href="https://twitter.com/ZambiaRevenue" target="_blank" class="social-twitter">
+                                                        <i class="fa fa-twitter"></i>
+                                                    </a>
+                                                </li>
+                                                                                            <li>
+                                                    <a href="https://www.instagram.com/zambiarevenue/" target="_blank" class="social-instagram">
+                                                        <i class="fa fa-instagram"></i>
+                                                    </a>
+                                                </li>
+                                                                                            <li>
+                                                    <a href="https://www.linkedin.com/company/zambia-revenue-authority-zra" target="_blank" class="social-linkedin">
+                                                        <i class="fa fa-linkedin"></i>
+                                                    </a>
+                                                </li>
+                                                                                            <li>
+                                                    <a href="https://www.youtube.com/channel/UCl33kV0hh-0mrNSl4aPJM_A" target="_blank" class="social-youtube">
+                                                        <i class="fa fa-youtube"></i>
+                                                    </a>
+                                                </li>
+                                                                                    </ul>
+                                    </div>
+                                                                                                                        <div class="copyright">
+                                                                            © 2026 Zambia Revenue Authority. All rights reserved                                                                    </div>
+                                                    </div>
+                    </div>
+                </div>
+                    </footer>
+        </div> <!--#wrapper-->
+
+		<script>
+			window.RS_MODULES = window.RS_MODULES || {};
+			window.RS_MODULES.modules = window.RS_MODULES.modules || {};
+			window.RS_MODULES.waiting = window.RS_MODULES.waiting || [];
+			window.RS_MODULES.defered = false;
+			window.RS_MODULES.moduleWaiting = window.RS_MODULES.moduleWaiting || {};
+			window.RS_MODULES.type = 'compiled';
+		</script>
+		<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"\/*"},{"not":{"href_matches":["\/wp-*.php","\/wp-admin\/*","\/wp-content\/uploads\/*","\/wp-content\/*","\/wp-content\/plugins\/*","\/wp-content\/themes\/consulting\/*","\/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+            <script>
+                jQuery(function($){
+
+                    
+                });
+            </script>
+            <div id="fb-root"></div>
+            <link rel="stylesheet" id="rs-plugin-settings-css" href="./PAYE Calculator – Zambia Revenue Authority_files/rs6.css" type="text/css" media="all">
+<style id="rs-plugin-settings-inline-css" type="text/css">
+#rs-demo-id {}
+</style>
+<script type="text/javascript" src="./PAYE Calculator – Zambia Revenue Authority_files/imagesloaded.pkgd.min.js.download" id="wplp_addon_imagesloaded-js"></script>
+<script type="text/javascript" src="./PAYE Calculator – Zambia Revenue Authority_files/hooks.min.js.download" id="wp-hooks-js"></script>
+<script type="text/javascript" src="./PAYE Calculator – Zambia Revenue Authority_files/i18n.min.js.download" id="wp-i18n-js"></script>
+<script type="text/javascript" id="wp-i18n-js-after">
+/* <![CDATA[ */
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+/* ]]> */
+</script>
+<script type="text/javascript" src="./PAYE Calculator – Zambia Revenue Authority_files/jquery.form.min.js.download" id="jquery-form-js"></script>
+<script type="text/javascript" src="./PAYE Calculator – Zambia Revenue Authority_files/bootstrap.min(1).js.download" id="bootstrap-js"></script>
+<script type="text/javascript" src="./PAYE Calculator – Zambia Revenue Authority_files/select2.min.js.download" id="select2-js"></script>
+<script type="text/javascript" src="./PAYE Calculator – Zambia Revenue Authority_files/custom.js.download" id="consulting-custom-js"></script>
+<script type="text/javascript" id="pojo-a11y-js-extra">
+/* <![CDATA[ */
+var PojoA11yOptions = {"focusable":"","remove_link_target":"","add_role_links":"","enable_save":"","save_expiration":""};
+/* ]]> */
+</script>
+<script type="text/javascript" src="./PAYE Calculator – Zambia Revenue Authority_files/app.min.js.download" id="pojo-a11y-js"></script>
+<script type="text/javascript" src="./PAYE Calculator – Zambia Revenue Authority_files/app.js.download" id="stm_hb_scripts-js"></script>
+<script type="text/javascript" src="./PAYE Calculator – Zambia Revenue Authority_files/sticky.js.download" id="stm_hb_scripts_sticky-js"></script>
+		
+				
+		
+</body></html>
